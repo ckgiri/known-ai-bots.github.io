@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>cohere-training-data-crawler: Cohere&#39;s ai training bot | Known AI Bots</title>
+<meta name="description" content="cohere-training-data-crawler is run by Cohere and collects pages to train AI models. Whether it obeys robots.txt, how to block it, and how to verify it&#39;s real.">
+<link rel="canonical" href="https://known-ai-bots.github.io/bots/cohere-training-data-crawler.html">
+<meta property="og:title" content="cohere-training-data-crawler: Cohere&#39;s ai training bot | Known AI Bots">
+<meta property="og:description" content="cohere-training-data-crawler is run by Cohere and collects pages to train AI models. Whether it obeys robots.txt, how to block it, and how to verify it&#39;s real.">
+<meta property="og:url" content="https://known-ai-bots.github.io/bots/cohere-training-data-crawler.html">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🤖</text></svg>">
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="wrap">
+  <a class="brand" href="/">🤖 Known AI Bots</a>
+  <nav><a href="/#list">List</a><a href="/#lookup">Lookup</a><a href="/#robots">robots.txt</a><a href="https://github.com/known-ai-bots/known-ai-bots">GitHub</a></nav>
+</div></header>
+<main id="main" class="wrap">
+
+<p class="crumbs"><a href="/">Known AI Bots</a> › <a href="/#list">List</a></p>
+<h1>cohere-training-data-crawler</h1>
+<p class="lead">cohere-training-data-crawler is run by <strong>Cohere</strong>. It collects pages to train AI models.</p>
+<p class="note">Listed by community sources. Cohere&#39;s crawler page doesn&#39;t mention it and says Cohere doesn&#39;t crawl the web with its bots.</p>
+<dl class="facts">
+  <dt>Operator</dt><dd>Cohere</dd>
+  <dt>Purpose</dt><dd><span class="pill training">AI training</span></dd>
+  <dt>Obeys robots.txt</dt><dd>Not stated by the operator.</dd>
+  <dt>User-Agent contains</dt><dd><code>cohere-training-data-crawler</code></dd>
+  <dt>Documentation</dt><dd>No official documentation found.</dd>
+  <dt>Last checked</dt><dd>2026-12-02</dd>
+</dl>
+<h2>How to block cohere-training-data-crawler</h2>
+<p>In robots.txt:</p>
+<pre><code>User-agent: cohere-training-data-crawler
+Disallow: /</code></pre>
+<p>On nginx, to refuse it even if it ignores robots.txt:</p>
+<pre><code>if ($http_user_agent ~* "cohere-training-data-crawler") { return 403; }</code></pre>
+<h2>How to verify cohere-training-data-crawler</h2>
+<p>Cohere doesn't publish IP addresses or hostnames for cohere-training-data-crawler, so a request that claims to be cohere-training-data-crawler can't be confirmed. Treat the User-Agent as a claim.</p>
+<p class="muted">Something wrong or out of date? <a href="https://github.com/known-ai-bots/known-ai-bots/issues/new?title=Correction%3A%20cohere-training-data-crawler">Report it</a>.</p>
+
+</main>
+<footer class="foot"><div class="wrap">
+  <p>102 bots · updated 2026-12-02 · <a href="https://github.com/known-ai-bots/known-ai-bots">Open source</a> (MIT) · <a href="/bots.json">bots.json</a> · <a href="https://github.com/known-ai-bots/known-ai-bots/blob/main/CONTRIBUTING.md">Suggest a bot</a></p>
+  <p class="muted">Checked every week against the operators' IP-range files and the community <a href="https://github.com/ai-robots-txt/ai.robots.txt">ai.robots.txt</a> list.</p>
+</div></footer>
+
+</body>
+</html>

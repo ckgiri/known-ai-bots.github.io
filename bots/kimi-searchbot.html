@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kimi-SearchBot: Moonshot AI&#39;s ai search bot | Known AI Bots</title>
+<meta name="description" content="Kimi-SearchBot is run by Moonshot AI and powers an AI search or answer product, which can link back to your site. Whether it obeys robots.txt, how to block it, and how to verify it&#39;s real.">
+<link rel="canonical" href="https://known-ai-bots.github.io/bots/kimi-searchbot.html">
+<meta property="og:title" content="Kimi-SearchBot: Moonshot AI&#39;s ai search bot | Known AI Bots">
+<meta property="og:description" content="Kimi-SearchBot is run by Moonshot AI and powers an AI search or answer product, which can link back to your site. Whether it obeys robots.txt, how to block it, and how to verify it&#39;s real.">
+<meta property="og:url" content="https://known-ai-bots.github.io/bots/kimi-searchbot.html">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🤖</text></svg>">
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="wrap">
+  <a class="brand" href="/">🤖 Known AI Bots</a>
+  <nav><a href="/#list">List</a><a href="/#lookup">Lookup</a><a href="/#robots">robots.txt</a><a href="https://github.com/known-ai-bots/known-ai-bots">GitHub</a></nav>
+</div></header>
+<main id="main" class="wrap">
+
+<p class="crumbs"><a href="/">Known AI Bots</a> › <a href="/#list">List</a></p>
+<h1>Kimi-SearchBot</h1>
+<p class="lead">Kimi-SearchBot is run by <strong>Moonshot AI</strong>. It powers an AI search or answer product, which can link back to your site.</p>
+
+<dl class="facts">
+  <dt>Operator</dt><dd>Moonshot AI</dd>
+  <dt>Purpose</dt><dd><span class="pill search">AI search</span></dd>
+  <dt>Obeys robots.txt</dt><dd>Yes, the operator says it obeys robots.txt.</dd>
+  <dt>User-Agent contains</dt><dd><code>Kimi-SearchBot</code></dd>
+  <dt>Documentation</dt><dd><a href="https://www.kimi.com/policies/kimi-crawlers">https://www.kimi.com/policies/kimi-crawlers</a></dd>
+  <dt>Last checked</dt><dd>2026-12-02</dd>
+</dl>
+<h2>How to block Kimi-SearchBot</h2>
+<p>In robots.txt:</p>
+<pre><code>User-agent: Kimi-SearchBot
+Disallow: /</code></pre>
+<p>On nginx, to refuse it even if it ignores robots.txt:</p>
+<pre><code>if ($http_user_agent ~* "Kimi-SearchBot") { return 403; }</code></pre>
+<h2>How to verify Kimi-SearchBot</h2>
+<p>Moonshot AI publishes the IP addresses Kimi-SearchBot uses: <a href="https://www.kimi.com/policies/kimi-searchbot.json">https://www.kimi.com/policies/kimi-searchbot.json</a>. A request that claims to be Kimi-SearchBot from any other address is fake.</p>
+<p class="muted">Something wrong or out of date? <a href="https://github.com/known-ai-bots/known-ai-bots/issues/new?title=Correction%3A%20Kimi-SearchBot">Report it</a>.</p>
+
+</main>
+<footer class="foot"><div class="wrap">
+  <p>102 bots · updated 2026-12-02 · <a href="https://github.com/known-ai-bots/known-ai-bots">Open source</a> (MIT) · <a href="/bots.json">bots.json</a> · <a href="https://github.com/known-ai-bots/known-ai-bots/blob/main/CONTRIBUTING.md">Suggest a bot</a></p>
+  <p class="muted">Checked every week against the operators' IP-range files and the community <a href="https://github.com/ai-robots-txt/ai.robots.txt">ai.robots.txt</a> list.</p>
+</div></footer>
+
+</body>
+</html>

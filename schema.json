@@ -1,0 +1,109 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://known-ai-bots.github.io/schema.json",
+  "title": "Known AI Bots",
+  "description": "An open list of known AI bots: crawlers, AI search bots and agents.",
+  "type": "object",
+  "required": [
+    "updated",
+    "count",
+    "bots"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "updated": {
+      "type": "string",
+      "format": "date",
+      "description": "The date the list was last reviewed."
+    },
+    "count": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "bots": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "name",
+          "operator",
+          "purpose"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "name": {
+            "type": "string",
+            "minLength": 1,
+            "description": "The product token: what the bot sends in its User-Agent and obeys in robots.txt."
+          },
+          "operator": {
+            "type": "string",
+            "minLength": 1,
+            "description": "The company or project that runs it."
+          },
+          "purpose": {
+            "enum": [
+              "training",
+              "search",
+              "user",
+              "other"
+            ],
+            "description": "training: collects pages to train AI models. search: powers an AI search or answer product. user: fetches a page because a person asked an assistant or agent to. other: anything else, or not documented."
+          },
+          "robotsTxtOnly": {
+            "type": "boolean",
+            "description": "Only used in robots.txt; it never appears in a User-Agent."
+          },
+          "userAgentTokens": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "pattern": "^[a-z0-9 ._-]+$"
+            },
+            "description": "Extra lowercase strings that identify the bot in a User-Agent. The name always counts."
+          },
+          "ipRanges": {
+            "type": "string",
+            "format": "uri",
+            "description": "The operator's official JSON list of IP ranges."
+          },
+          "reverseDns": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            },
+            "description": "Hostname suffixes that real requests resolve to, confirmed with a forward lookup."
+          },
+          "docs": {
+            "type": "string",
+            "format": "uri",
+            "description": "The operator's documentation of the bot."
+          },
+          "respectsRobotsTxt": {
+            "enum": [
+              "yes",
+              "no",
+              "partial"
+            ],
+            "description": "What the operator says: yes (obeys robots.txt), no (robots.txt does not apply, common for fetches a person asked for), partial (with conditions). Left out when the operator doesn't say."
+          },
+          "verified": {
+            "type": "string",
+            "format": "date",
+            "description": "When this entry was last checked against its source."
+          },
+          "signatureAgent": {
+            "type": "string",
+            "format": "uri",
+            "description": "For bots that sign their requests (Web Bot Auth, HTTP Message Signatures): the Signature-Agent value, whose /.well-known/http-message-signatures-directory lists the public keys."
+          },
+          "notes": {
+            "type": "string",
+            "maxLength": 300,
+            "description": "Anything a site owner should know, in one or two sentences."
+          }
+        }
+      }
+    }
+  }
+}

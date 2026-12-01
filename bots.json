@@ -1,0 +1,903 @@
+{
+  "updated": "2026-12-02",
+  "count": 102,
+  "bots": [
+    {
+      "name": "QwenBot",
+      "operator": "Alibaba",
+      "purpose": "training",
+      "notes": "Listed by community sources; Alibaba doesn't document this token.",
+      "verified": "2026-12-02"
+    },
+    {
+      "name": "TongyiBot",
+      "operator": "Alibaba",
+      "purpose": "user",
+      "notes": "Listed by community sources; Alibaba doesn't document this token.",
+      "verified": "2026-12-02"
+    },
+    {
+      "name": "AI2Bot",
+      "operator": "Allen Institute for AI",
+      "purpose": "training",
+      "docs": "https://allenai.org/crawler",
+      "notes": "Collects pages to train Ai2's open language models.",
+      "verified": "2026-12-02"
+    },
+    {
+      "name": "Ai2Bot-Dolma",
+      "operator": "Allen Institute for AI",
+      "purpose": "training",
+      "notes": "Listed by community sources; Ai2 doesn't document this token.",
+      "verified": "2026-12-02"
+    },
+    {
+      "name": "amazon-kendra",
+      "operator": "Amazon",
+      "purpose": "search",
+      "docs": "https://docs.aws.amazon.com/kendra/latest/dg/stop-web-crawler.html",
+      "respectsRobotsTxt": "yes",
+      "notes": "Crawler for Amazon Kendra, AWS's AI enterprise search. Kendra is closed to new customers.",
+      "verified": "2026-12-02"
+    },
+    {
+      "name": "amazon-QBusiness",
+      "operator": "Amazon",
+      "purpose": "search",
+      "docs": "https://docs.aws.amazon.com/amazonq/latest/qbusiness-ug/stop-web-crawler.html",
+      "respectsRobotsTxt": "yes",
+      "notes": "Crawler for Amazon Q Business, an AI assistant for companies.",
+      "verified": "2026-12-02"
+    },
+    {
+      "name": "Amazonbot",
+      "operator": "Amazon",
+      "purpose": "training",
+      "docs": "https://developer.amazon.com/amazonbot",
+      "respectsRobotsTxt": "yes",
+      "reverseDns": [
+        "crawl.amazonbot.amazon"
+      ],
+      "notes": "Amazon says it improves Amazon's products and may be used to train Amazon AI models. Amzn-SearchBot is the search crawler.",
+      "verified": "2026-12-02"
+    },
+    {
+      "name": "Amzn-SearchBot",
+      "operator": "Amazon",
+      "purpose": "search",
+      "docs": "https://developer.amazon.com/amazonbot",
+      "respectsRobotsTxt": "yes",
+      "notes": "Powers search in Amazon products such as Alexa. Amazon says it doesn't crawl for AI training.",
+      "verified": "2026-12-02"
+    },
+    {
+      "name": "Amzn-User",
+      "operator": "Amazon",
+      "purpose": "user",
+      "docs": "https://developer.amazon.com/amazonbot",
+      "respectsRobotsTxt": "partial",
+      "verified": "2026-12-02"
+    },
+    {
+      "name": "bedrockbot",
+      "operator": "Amazon",
+      "purpose": "other",
+      "docs": "https://docs.aws.amazon.com/bedrock/latest/userguide/webcrawl-data-source-connector.html",
+      "respectsRobotsTxt": "yes",
+      "notes": "Crawls sites AWS customers choose for their Amazon Bedrock knowledge bases.",
+      "verified": "2026-12-02"
+    },
+    {
+      "name": "NovaAct",
+      "operator": "Amazon",
+      "purpose": "user",
+      "notes": "Amazon doesn't document this token. Nova Act uses Playwright's default User-Agent, so it may not appear in your logs.",
+      "verified": "2026-12-02"
+    },
+    {
+      "name": "anthropic-ai",
+      "operator": "Anthropic",
+      "purpose": "training",
+      "notes": "An older Anthropic token. Anthropic no longer documents it; ClaudeBot is the current training crawler.",
+      "verified": "2026-12-02"
+    },
+    {
+      "name": "Claude-Agent",
+      "operator": "Anthropic",
+      "purpose": "user",
+      "docs": "https://support.claude.com/en/articles/18234133-how-do-anthropic-hosted-browsers-identify-themselves-when-they-browse-the-web-on-a-user-s-behalf",
+      "verified": "2026-12-02"
+    },
+    {
+      "name": "Claude-SearchBot",
+      "operator": "Anthropic",
+      "purpose": "search",
+      "docs": "https://support.claude.com/en/articles/8896518-does-anthropic-crawl-data-from-the-web-and-how-can-site-owners-block-the-crawler",
+      "respectsRobotsTxt": "yes",
+      "verified": "2026-12-02"
+    },
+    {
+      "name": "Claude-User",
+      "operator": "Anthropic",
+      "purpose": "user",
+      "docs": "https://support.claude.com/en/articles/8896518-does-anthropic-crawl-data-from-the-web-and-how-can-site-owners-block-the-crawler",
+      "respectsRobotsTxt": "yes",
+      "notes": "Also used by Claude Code when it fetches a web page.",
+      "verified": "2026-12-02"
+    },
+    {
+      "name": "Claude-Web",
+      "operator": "Anthropic",
+      "purpose": "other",
+      "notes": "An older Anthropic token. Anthropic no longer documents it.",
+      "verified": "2026-12-02"
+    },
+    {
+      "name": "ClaudeBot",
+      "operator": "Anthropic",
+      "purpose": "training",
+      "docs": "https://support.claude.com/en/articles/8896518-does-anthropic-crawl-data-from-the-web-and-how-can-site-owners-block-the-crawler",
+      "respectsRobotsTxt": "yes",
+      "verified": "2026-12-02"
+    },
+    {
+      "name": "Applebot",
+      "operator": "Apple",
+      "purpose": "search",
+      "docs": "https://support.apple.com/en-us/119829",
+      "respectsRobotsTxt": "yes",
+      "ipRanges": "https://search.developer.apple.com/applebot.json",
+      "reverseDns": [
+        "applebot.apple.com"
+      ],
+      "notes": "Powers Siri, Spotlight and Safari. Apple may also use what it crawls for AI training unless you block Applebot-Extended.",
+      "verified": "2026-12-02"
+    },
+    {
+      "name": "Applebot-Extended",
+      "operator": "Apple",
+      "purpose": "training",
+      "robotsTxtOnly": true,
+      "docs": "https://support.apple.com/en-us/119829",
+      "respectsRobotsTxt": "yes",
+      "verified": "2026-12-02"
+    },
+    {
+      "name": "atlassian-bot",
+      "operator": "Atlassian",
+      "purpose": "search",
+      "docs": "https://support.atlassian.com/organization-administration/docs/connect-custom-website-to-rovo/",
+      "respectsRobotsTxt": "yes",
+      "notes": "Indexes websites connected to Rovo, Atlassian's AI search and agents.",
+      "verified": "2026-12-02"
+    },
+    {
+      "name": "ERNIEBot",
+      "operator": "Baidu",
+      "purpose": "training",
+      "notes": "Listed by community sources; Baidu doesn't document this token.",
+      "verified": "2026-12-02"
+    },
+    {
+      "name": "YiyanBot",
+      "operator": "Baidu",
+      "purpose": "user",
+      "notes": "Listed by community sources; Baidu doesn't document this token.",
+      "verified": "2026-12-02"
+    },
+    {
+      "name": "Bravebot",
+      "operator": "Brave",
+      "purpose": "search",
+      "notes": "Brave says its search crawler doesn't use a separate User-Agent, so this token may never appear. It comes from community sources.",
+      "verified": "2026-12-02"
+    },
+    {
+      "name": "Brightbot",
+      "operator": "Bright Data",
+      "purpose": "other",
+      "docs": "https://brightdata.com/brightbot",
+      "notes": "Bright Data's main data collection crawler. It follows Bright Data's own rules rather than stating it obeys robots.txt.",
+      "verified": "2026-12-02"
+    },
+    {
+      "name": "Bytespider",
+      "operator": "ByteDance",
+      "purpose": "training",
+      "notes": "ByteDance doesn't document this crawler. Independent reports say it often ignores robots.txt, so block it on your server too.",
+      "verified": "2026-12-02"
+    },
+    {
+      "name": "DoubaoBot",
+      "operator": "ByteDance",
+      "purpose": "other",
+      "notes": "Listed by community sources; ByteDance doesn't document this token.",
+      "verified": "2026-12-02"
+    },
+    {
+      "name": "TikTokSpider",
+      "operator": "ByteDance",
+      "purpose": "training",
+      "notes": "Listed by community sources; ByteDance doesn't document this token.",
+      "verified": "2026-12-02"
+    },
+    {
+      "name": "TerraCotta",
+      "operator": "Ceramic AI",
+      "purpose": "search",
+      "docs": "https://github.com/CeramicTeam/CeramicTerracotta",
+      "respectsRobotsTxt": "yes",
+      "verified": "2026-12-02"
+    },
+    {
+      "name": "Channel3Bot",
+      "operator": "Channel3",
+      "purpose": "search",
+      "docs": "https://channel3.ai/channel3bot",
+      "respectsRobotsTxt": "yes",
+      "reverseDns": [
+        "bot.trychannel3.com"
+      ],
+      "notes": "Indexes product pages into a catalog that AI shopping agents search.",
+      "verified": "2026-12-02"
+    },
+    {
+      "name": "Cloudflare-AI-Search",
+      "operator": "Cloudflare",
+      "purpose": "search",
+      "docs": "https://developers.cloudflare.com/ai-search/platform/release-note/",
+      "respectsRobotsTxt": "yes",
+      "notes": "Crawls websites that Cloudflare AI Search customers set up as a data source.",
+      "verified": "2026-12-02"
+    },
+    {
+      "name": "Cloudflare-AutoRAG",
+      "operator": "Cloudflare",
+      "purpose": "search",
+      "robotsTxtOnly": true,
+      "docs": "https://developers.cloudflare.com/ai-search/platform/release-note/",
+      "respectsRobotsTxt": "yes",
+      "notes": "Former name of Cloudflare-AI-Search. Cloudflare still honors it in robots.txt.",
+      "verified": "2026-12-02"
+    },
+    {
+      "name": "cohere-ai",
+      "operator": "Cohere",
+      "purpose": "other",
+      "notes": "Listed by community sources; Cohere doesn't document this token.",
+      "verified": "2026-12-02"
+    },
+    {
+      "name": "cohere-training-data-crawler",
+      "operator": "Cohere",
+      "purpose": "training",
+      "notes": "Listed by community sources. Cohere's crawler page doesn't mention it and says Cohere doesn't crawl the web with its bots.",
+      "verified": "2026-12-02"
+    },
+    {
+      "name": "CCBot",
+      "operator": "Common Crawl",
+      "purpose": "training",
+      "docs": "https://commoncrawl.org/ccbot",
+      "respectsRobotsTxt": "yes",
+      "ipRanges": "https://index.commoncrawl.org/ccbot.json",
+      "reverseDns": [
+        "crawl.commoncrawl.org"
+      ],
+      "notes": "Builds Common Crawl, an open web archive that many AI models are trained on.",
+      "verified": "2026-12-02"
+    },
+    {
+      "name": "DeepSeekBot",
+      "operator": "DeepSeek",
+      "purpose": "training",
+      "notes": "Listed by community sources; DeepSeek doesn't document this token.",
+      "verified": "2026-12-02"
+    },
+    {
+      "name": "Diffbot",
+      "operator": "Diffbot",
+      "purpose": "other",
+      "docs": "https://www.diffbot.com/docs/crawl/faq/robots-txt",
+      "respectsRobotsTxt": "partial",
+      "notes": "Crawls for Diffbot's knowledge graph and search. Diffbot says it isn't used for AI training.",
+      "verified": "2026-12-02"
+    },
+    {
+      "name": "Diffbot-User",
+      "operator": "Diffbot",
+      "purpose": "user",
+      "docs": "https://www.diffbot.com/docs/crawl/faq/robots-txt",
+      "verified": "2026-12-02"
+    },
+    {
+      "name": "DuckAssistBot",
+      "operator": "DuckDuckGo",
+      "purpose": "search",
+      "docs": "https://duckduckgo.com/duckduckgo-help-pages/results/duckassistbot",
+      "respectsRobotsTxt": "yes",
+      "ipRanges": "https://duckduckgo.com/duckassistbot.json",
+      "verified": "2026-12-02"
+    },
+    {
+      "name": "ElevenlabsBot",
+      "operator": "ElevenLabs",
+      "purpose": "user",
+      "docs": "https://elevenlabs.io/docs/bots",
+      "respectsRobotsTxt": "yes",
+      "notes": "Fetches pages ElevenLabs customers add to their AI agents' knowledge bases.",
+      "verified": "2026-12-02"
+    },
+    {
+      "name": "ElevenlabsCrawler",
+      "operator": "ElevenLabs",
+      "purpose": "training",
+      "docs": "https://elevenlabs.io/docs/bots",
+      "respectsRobotsTxt": "yes",
+      "verified": "2026-12-02"
+    },
+    {
+      "name": "ExaSearchBot",
+      "operator": "Exa",
+      "purpose": "search",
+      "docs": "https://crawler.exa.ai/",
+      "respectsRobotsTxt": "yes",
+      "signatureAgent": "https://crawler.exa.ai",
+      "verified": "2026-12-02"
+    },
+    {
+      "name": "ExaUser",
+      "operator": "Exa",
+      "purpose": "user",
+      "docs": "https://exauser.crawler.exa.ai/",
+      "respectsRobotsTxt": "no",
+      "verified": "2026-12-02"
+    },
+    {
+      "name": "FirecrawlAgent",
+      "operator": "Firecrawl",
+      "purpose": "other",
+      "docs": "https://docs.firecrawl.dev/advanced-scraping-guide",
+      "respectsRobotsTxt": "yes",
+      "notes": "Firecrawl applies robots.txt rules for this token, but its requests may not carry it in the User-Agent.",
+      "verified": "2026-12-02"
+    },
+    {
+      "name": "Gemini-Deep-Research",
+      "operator": "Google",
+      "purpose": "user",
+      "notes": "Listed by community sources; Google doesn't document this token.",
+      "verified": "2026-12-02"
+    },
+    {
+      "name": "Google-Agent",
+      "operator": "Google",
+      "purpose": "user",
+      "docs": "https://developers.google.com/crawling/docs/crawlers-fetchers/google-agent",
+      "respectsRobotsTxt": "no",
+      "ipRanges": "https://developers.google.com/static/crawling/ipranges/user-triggered-agents.json",
+      "reverseDns": [
+        "googleusercontent.com",
+        "google.com"
+      ],
+      "signatureAgent": "https://agent.bot.goog",
+      "notes": "Used by AI agents running on Google's infrastructure, such as Project Mariner. Google is testing signed requests from agent.bot.goog.",
+      "verified": "2026-12-02"
+    },
+    {
+      "name": "Google-CloudVertexBot",
+      "operator": "Google",
+      "purpose": "other",
+      "docs": "https://developers.google.com/crawling/docs/crawlers-fetchers/google-common-crawlers",
+      "respectsRobotsTxt": "yes",
+      "ipRanges": "https://developers.google.com/static/crawling/ipranges/common-crawlers.json",
+      "reverseDns": [
+        "googlebot.com"
+      ],
+      "notes": "Crawls sites their owners asked Google to crawl, for Vertex AI agents.",
+      "verified": "2026-12-02"
+    },
+    {
+      "name": "Google-Extended",
+      "operator": "Google",
+      "purpose": "training",
+      "robotsTxtOnly": true,
+      "docs": "https://developers.google.com/crawling/docs/crawlers-fetchers/google-common-crawlers",
+      "respectsRobotsTxt": "yes",
+      "notes": "Controls whether Google may use your pages to train and ground Gemini. It doesn't affect Google Search.",
+      "verified": "2026-12-02"
+    },
+    {
+      "name": "Google-GeminiNotebook",
+      "operator": "Google",
+      "purpose": "user",
+      "docs": "https://developers.google.com/crawling/docs/crawlers-fetchers/google-user-triggered-fetchers",
+      "respectsRobotsTxt": "no",
+      "reverseDns": [
+        "googleusercontent.com",
+        "google.com"
+      ],
+      "notes": "Fetches pages people add as sources to Gemini notebooks. Replaces Google-NotebookLM.",
+      "verified": "2026-12-02"
+    },
+    {
+      "name": "Google-NotebookLM",
+      "operator": "Google",
+      "purpose": "user",
+      "docs": "https://developers.google.com/crawling/docs/crawlers-fetchers/google-user-triggered-fetchers",
+      "respectsRobotsTxt": "no",
+      "reverseDns": [
+        "googleusercontent.com",
+        "google.com"
+      ],
+      "notes": "Former name, supported until August 2026. Google now uses Google-GeminiNotebook.",
+      "verified": "2026-12-02"
+    },
+    {
+      "name": "GoogleAgent-Mariner",
+      "operator": "Google",
+      "purpose": "user",
+      "notes": "Listed by community sources; Google doesn't document this token. Google's browsing agents identify as Google-Agent.",
+      "verified": "2026-12-02"
+    },
+    {
+      "name": "GoogleOther",
+      "operator": "Google",
+      "purpose": "other",
+      "docs": "https://developers.google.com/crawling/docs/crawlers-fetchers/google-common-crawlers",
+      "respectsRobotsTxt": "yes",
+      "ipRanges": "https://developers.google.com/static/crawling/ipranges/common-crawlers.json",
+      "reverseDns": [
+        "googlebot.com"
+      ],
+      "notes": "Google's general-purpose crawler for product teams and research. It doesn't affect Google Search.",
+      "verified": "2026-12-02"
+    },
+    {
+      "name": "GoogleOther-Image",
+      "operator": "Google",
+      "purpose": "other",
+      "docs": "https://developers.google.com/crawling/docs/crawlers-fetchers/google-common-crawlers",
+      "respectsRobotsTxt": "yes",
+      "ipRanges": "https://developers.google.com/static/crawling/ipranges/common-crawlers.json",
+      "reverseDns": [
+        "googlebot.com"
+      ],
+      "verified": "2026-12-02"
+    },
+    {
+      "name": "GoogleOther-Video",
+      "operator": "Google",
+      "purpose": "other",
+      "docs": "https://developers.google.com/crawling/docs/crawlers-fetchers/google-common-crawlers",
+      "respectsRobotsTxt": "yes",
+      "ipRanges": "https://developers.google.com/static/crawling/ipranges/common-crawlers.json",
+      "reverseDns": [
+        "googlebot.com"
+      ],
+      "verified": "2026-12-02"
+    },
+    {
+      "name": "Haiku-SearchBot",
+      "operator": "Haiku",
+      "purpose": "user",
+      "docs": "https://haiku.fr/robots-doc",
+      "notes": "Fetches pages for users of Haiku, a legal AI assistant. Haiku says it isn't used for crawling or AI training.",
+      "verified": "2026-12-02"
+    },
+    {
+      "name": "ImagesiftBot",
+      "operator": "Hive",
+      "purpose": "other",
+      "docs": "https://imagesift.com/about",
+      "respectsRobotsTxt": "yes",
+      "notes": "Builds an index for similar-image search. Hive doesn't say it's used for AI training.",
+      "verified": "2026-12-02"
+    },
+    {
+      "name": "PanguBot",
+      "operator": "Huawei",
+      "purpose": "training",
+      "notes": "Listed by community sources; Huawei doesn't document this token.",
+      "verified": "2026-12-02"
+    },
+    {
+      "name": "PetalBot",
+      "operator": "Huawei",
+      "purpose": "search",
+      "docs": "https://webmaster.petalsearch.com/site/petalbot",
+      "respectsRobotsTxt": "yes",
+      "reverseDns": [
+        "petalsearch.com",
+        "aspiegel.com"
+      ],
+      "notes": "Powers Petal Search and Huawei's assistant and AI search.",
+      "verified": "2026-12-02"
+    },
+    {
+      "name": "iaskspider",
+      "operator": "iAsk.ai",
+      "purpose": "search",
+      "notes": "Listed by community sources; iAsk.ai doesn't document this token.",
+      "verified": "2026-12-02"
+    },
+    {
+      "name": "img2dataset",
+      "operator": "img2dataset",
+      "purpose": "training",
+      "docs": "https://github.com/rom1504/img2dataset",
+      "notes": "An open-source tool for building image datasets for machine learning. It only sends this token when its user sets one; it obeys noai and noimageai X-Robots-Tag headers.",
+      "verified": "2026-12-02"
+    },
+    {
+      "name": "kagi-fetcher",
+      "operator": "Kagi",
+      "purpose": "user",
+      "notes": "Listed by community sources; Kagi documents only Kagibot, its search crawler.",
+      "verified": "2026-12-02"
+    },
+    {
+      "name": "Kangaroo Bot",
+      "operator": "Kangaroo LLM",
+      "purpose": "training",
+      "notes": "Listed by community sources. Kangaroo LLM's website appears inactive.",
+      "verified": "2026-12-02"
+    },
+    {
+      "name": "KlaviyoAIBot",
+      "operator": "Klaviyo",
+      "purpose": "other",
+      "docs": "https://help.klaviyo.com/hc/en-us/articles/40496146232219",
+      "respectsRobotsTxt": "yes",
+      "notes": "Scans sites linked to Klaviyo accounts for Klaviyo's AI features.",
+      "verified": "2026-12-02"
+    },
+    {
+      "name": "Liner-User",
+      "operator": "Liner",
+      "purpose": "user",
+      "docs": "https://liner-bot.liner.com/docs/liner-bot",
+      "respectsRobotsTxt": "yes",
+      "verified": "2026-12-02"
+    },
+    {
+      "name": "LinerBot",
+      "operator": "Liner",
+      "purpose": "other",
+      "notes": "Listed by community sources; Liner's documentation for it couldn't be reached.",
+      "verified": "2026-12-02"
+    },
+    {
+      "name": "LinkupBot",
+      "operator": "Linkup",
+      "purpose": "search",
+      "docs": "https://linkup.so/bot",
+      "respectsRobotsTxt": "yes",
+      "verified": "2026-12-02"
+    },
+    {
+      "name": "Manus-User",
+      "operator": "Manus",
+      "purpose": "user",
+      "notes": "Listed by community sources; Manus doesn't document this token.",
+      "verified": "2026-12-02"
+    },
+    {
+      "name": "FacebookBot",
+      "operator": "Meta",
+      "purpose": "training",
+      "notes": "An older Meta token. Meta no longer documents it.",
+      "verified": "2026-12-02"
+    },
+    {
+      "name": "Meta-ExternalAgent",
+      "operator": "Meta",
+      "purpose": "training",
+      "docs": "https://developers.facebook.com/docs/sharing/webmasters/web-crawlers",
+      "respectsRobotsTxt": "yes",
+      "verified": "2026-12-02"
+    },
+    {
+      "name": "Meta-ExternalFetcher",
+      "operator": "Meta",
+      "purpose": "user",
+      "docs": "https://developers.facebook.com/docs/sharing/webmasters/web-crawlers",
+      "respectsRobotsTxt": "partial",
+      "verified": "2026-12-02"
+    },
+    {
+      "name": "Meta-WebIndexer",
+      "operator": "Meta",
+      "purpose": "search",
+      "docs": "https://developers.facebook.com/docs/sharing/webmasters/web-crawlers",
+      "respectsRobotsTxt": "yes",
+      "notes": "Helps Meta AI cite and link to your pages.",
+      "verified": "2026-12-02"
+    },
+    {
+      "name": "AzureAI-SearchBot",
+      "operator": "Microsoft",
+      "purpose": "search",
+      "notes": "Listed by community sources; Microsoft doesn't document it.",
+      "verified": "2026-12-02"
+    },
+    {
+      "name": "MistralAI-Index",
+      "operator": "Mistral",
+      "purpose": "search",
+      "docs": "https://docs.mistral.ai/robots",
+      "ipRanges": "https://mistral.ai/mistralai-index-ips.json",
+      "verified": "2026-12-02"
+    },
+    {
+      "name": "MistralAI-Training",
+      "operator": "Mistral",
+      "purpose": "training",
+      "docs": "https://docs.mistral.ai/robots",
+      "respectsRobotsTxt": "yes",
+      "verified": "2026-12-02"
+    },
+    {
+      "name": "MistralAI-User",
+      "operator": "Mistral",
+      "purpose": "user",
+      "docs": "https://docs.mistral.ai/robots",
+      "ipRanges": "https://mistral.ai/mistralai-user-ips.json",
+      "verified": "2026-12-02"
+    },
+    {
+      "name": "Kimi-SearchBot",
+      "operator": "Moonshot AI",
+      "purpose": "search",
+      "docs": "https://www.kimi.com/policies/kimi-crawlers",
+      "respectsRobotsTxt": "yes",
+      "ipRanges": "https://www.kimi.com/policies/kimi-searchbot.json",
+      "verified": "2026-12-02"
+    },
+    {
+      "name": "Kimi-User",
+      "operator": "Moonshot AI",
+      "purpose": "user",
+      "docs": "https://www.kimi.com/policies/kimi-crawlers",
+      "respectsRobotsTxt": "partial",
+      "ipRanges": "https://www.kimi.com/policies/kimi-user.json",
+      "verified": "2026-12-02"
+    },
+    {
+      "name": "KimiBot",
+      "operator": "Moonshot AI",
+      "purpose": "training",
+      "docs": "https://www.kimi.com/policies/kimi-crawlers",
+      "respectsRobotsTxt": "yes",
+      "ipRanges": "https://www.kimi.com/policies/kimibot.json",
+      "verified": "2026-12-02"
+    },
+    {
+      "name": "Mozilla-Tabstack",
+      "operator": "Mozilla",
+      "purpose": "user",
+      "docs": "https://docs.tabstack.ai/trust/controlling-access/",
+      "notes": "Browser infrastructure that AI agents use, run by Mozilla.",
+      "verified": "2026-12-02"
+    },
+    {
+      "name": "ICC-Crawler",
+      "operator": "NICT (Japan)",
+      "purpose": "other",
+      "docs": "https://ucri.nict.go.jp/en/icccrawler.html",
+      "respectsRobotsTxt": "yes",
+      "notes": "Collects pages for NICT's research on translation, information analysis and AI.",
+      "verified": "2026-12-02"
+    },
+    {
+      "name": "ChatGPT Agent",
+      "operator": "OpenAI",
+      "purpose": "user",
+      "docs": "https://help.openai.com/en/articles/11845367-chatgpt-agent-allowlisting",
+      "signatureAgent": "https://chatgpt.com",
+      "notes": "Sends an ordinary Chrome User-Agent. Identify it by its signed requests (Signature-Agent: https://chatgpt.com).",
+      "verified": "2026-12-02"
+    },
+    {
+      "name": "ChatGPT-User",
+      "operator": "OpenAI",
+      "purpose": "user",
+      "docs": "https://developers.openai.com/api/docs/bots",
+      "respectsRobotsTxt": "partial",
+      "ipRanges": "https://openai.com/chatgpt-user.json",
+      "verified": "2026-12-02"
+    },
+    {
+      "name": "GPTBot",
+      "operator": "OpenAI",
+      "purpose": "training",
+      "docs": "https://developers.openai.com/api/docs/bots",
+      "respectsRobotsTxt": "yes",
+      "ipRanges": "https://openai.com/gptbot.json",
+      "verified": "2026-12-02"
+    },
+    {
+      "name": "OAI-AdsBot",
+      "operator": "OpenAI",
+      "purpose": "other",
+      "docs": "https://developers.openai.com/api/docs/bots",
+      "ipRanges": "https://openai.com/adsbot.json",
+      "verified": "2026-12-02"
+    },
+    {
+      "name": "OAI-SearchBot",
+      "operator": "OpenAI",
+      "purpose": "search",
+      "docs": "https://developers.openai.com/api/docs/bots",
+      "respectsRobotsTxt": "yes",
+      "ipRanges": "https://openai.com/searchbot.json",
+      "verified": "2026-12-02"
+    },
+    {
+      "name": "Shap-User",
+      "operator": "Parallel Web Systems",
+      "purpose": "user",
+      "docs": "https://parallel.ai/parallel-web-systems-bots",
+      "respectsRobotsTxt": "no",
+      "verified": "2026-12-02"
+    },
+    {
+      "name": "ShapBot",
+      "operator": "Parallel Web Systems",
+      "purpose": "search",
+      "docs": "https://docs.parallel.ai/features/crawler",
+      "respectsRobotsTxt": "yes",
+      "ipRanges": "https://docs.parallel.ai/resources/shapbot.json",
+      "notes": "Powers Parallel's AI search and research APIs. Also signs its requests (Web Bot Auth).",
+      "verified": "2026-12-02"
+    },
+    {
+      "name": "Perplexity-User",
+      "operator": "Perplexity",
+      "purpose": "user",
+      "docs": "https://docs.perplexity.ai/guides/bots",
+      "respectsRobotsTxt": "no",
+      "ipRanges": "https://www.perplexity.ai/perplexity-user.json",
+      "verified": "2026-12-02"
+    },
+    {
+      "name": "PerplexityBot",
+      "operator": "Perplexity",
+      "purpose": "search",
+      "docs": "https://docs.perplexity.ai/guides/bots",
+      "respectsRobotsTxt": "yes",
+      "ipRanges": "https://www.perplexity.ai/perplexitybot.json",
+      "verified": "2026-12-02"
+    },
+    {
+      "name": "PhindBot",
+      "operator": "Phind",
+      "purpose": "search",
+      "notes": "Listed by community sources; Phind doesn't document this token.",
+      "verified": "2026-12-02"
+    },
+    {
+      "name": "Reflectionbot",
+      "operator": "Reflection AI",
+      "purpose": "training",
+      "docs": "https://reflection.ai/bot",
+      "respectsRobotsTxt": "yes",
+      "ipRanges": "https://reflection.ai/bot/ips.json",
+      "reverseDns": [
+        "reflection.ai"
+      ],
+      "verified": "2026-12-02"
+    },
+    {
+      "name": "Cotoyogi",
+      "operator": "ROIS (Japan)",
+      "purpose": "other",
+      "docs": "https://ds.rois.ac.jp/center8/crawler/",
+      "respectsRobotsTxt": "yes",
+      "notes": "Collects Japanese-language data for research by ROIS, a Japanese research organization.",
+      "verified": "2026-12-02"
+    },
+    {
+      "name": "SBIntuitionsBot",
+      "operator": "SB Intuitions (SoftBank)",
+      "purpose": "training",
+      "docs": "https://www.sbintuitions.co.jp/en/bot/",
+      "respectsRobotsTxt": "yes",
+      "verified": "2026-12-02"
+    },
+    {
+      "name": "SemrushBot-OCOB",
+      "operator": "Semrush",
+      "purpose": "other",
+      "docs": "https://www.semrush.com/bot/",
+      "notes": "Crawls pages for Semrush's AI Content Toolkit.",
+      "verified": "2026-12-02"
+    },
+    {
+      "name": "TavilyBot",
+      "operator": "Tavily",
+      "purpose": "search",
+      "notes": "Tavily says its crawler doesn't use a separate User-Agent, so this token may never appear. It comes from community sources.",
+      "verified": "2026-12-02"
+    },
+    {
+      "name": "Hunyuan",
+      "operator": "Tencent",
+      "purpose": "training",
+      "notes": "Listed by community sources; Tencent doesn't document this token.",
+      "verified": "2026-12-02"
+    },
+    {
+      "name": "Timpibot",
+      "operator": "Timpi",
+      "purpose": "training",
+      "notes": "Listed by community sources; Timpi doesn't document this token.",
+      "verified": "2026-12-02"
+    },
+    {
+      "name": "omgili",
+      "operator": "Webz.io",
+      "purpose": "other",
+      "userAgentTokens": [
+        "omgilibot"
+      ],
+      "docs": "https://webz.io/blog/web-data/what-is-the-omgili-bot-and-why-is-it-crawling-your-website/",
+      "respectsRobotsTxt": "yes",
+      "notes": "Crawls for Webz.io, which sells web data through its API.",
+      "verified": "2026-12-02"
+    },
+    {
+      "name": "Webzio-Extended",
+      "operator": "Webz.io",
+      "purpose": "training",
+      "robotsTxtOnly": true,
+      "docs": "https://webz.io/bot.html",
+      "respectsRobotsTxt": "yes",
+      "notes": "Marks Webz.io's data as usable or not for AI training. Blocking it opts out of training without blocking the crawler.",
+      "verified": "2026-12-02"
+    },
+    {
+      "name": "GrokBot",
+      "operator": "xAI",
+      "purpose": "other",
+      "notes": "Listed by community sources; xAI doesn't document this token.",
+      "verified": "2026-12-02"
+    },
+    {
+      "name": "xAI-Grok",
+      "operator": "xAI",
+      "purpose": "training",
+      "notes": "Listed by community sources; xAI doesn't document this token.",
+      "verified": "2026-12-02"
+    },
+    {
+      "name": "YandexAdditional",
+      "operator": "Yandex",
+      "purpose": "other",
+      "userAgentTokens": [
+        "yandexadditionalbot"
+      ],
+      "docs": "https://yandex.com/support/webmaster/en/robot-workings/check-yandex-robots.html",
+      "respectsRobotsTxt": "partial",
+      "reverseDns": [
+        "yandex.ru",
+        "yandex.net",
+        "yandex.com"
+      ],
+      "notes": "Controls whether your pages appear in Yandex's AI answers. Disallow it in robots.txt to opt out.",
+      "verified": "2026-12-02"
+    },
+    {
+      "name": "YouBot",
+      "operator": "You.com",
+      "purpose": "search",
+      "docs": "https://you.com/docs/youbot",
+      "respectsRobotsTxt": "yes",
+      "reverseDns": [
+        "search.you.com"
+      ],
+      "signatureAgent": "https://you.com",
+      "verified": "2026-12-02"
+    }
+  ]
+}

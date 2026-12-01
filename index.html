@@ -1,0 +1,197 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Known AI Bots: the open list of AI crawlers, AI search bots and agents</title>
+<meta name="description" content="An open list of 102 known AI bots (GPTBot, ClaudeBot, PerplexityBot and more): who runs each one, what it&#39;s for, whether it obeys robots.txt, and how to verify it. Ready-made robots.txt, nginx, Apache, Caddy and Cloudflare rules.">
+<link rel="canonical" href="https://known-ai-bots.github.io/">
+<meta property="og:title" content="Known AI Bots: the open list of AI crawlers, AI search bots and agents">
+<meta property="og:description" content="An open list of 102 known AI bots (GPTBot, ClaudeBot, PerplexityBot and more): who runs each one, what it&#39;s for, whether it obeys robots.txt, and how to verify it. Ready-made robots.txt, nginx, Apache, Caddy and Cloudflare rules.">
+<meta property="og:url" content="https://known-ai-bots.github.io/">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🤖</text></svg>">
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="wrap">
+  <a class="brand" href="/">🤖 Known AI Bots</a>
+  <nav><a href="/#list">List</a><a href="/#lookup">Lookup</a><a href="/#robots">robots.txt</a><a href="https://github.com/known-ai-bots/known-ai-bots">GitHub</a></nav>
+</div></header>
+<main id="main" class="wrap">
+
+<section class="hero">
+  <h1>Know which AI bots visit your site</h1>
+  <p class="lead">An open list of <strong>102 AI bots</strong>: who runs each one, what it's for, whether it obeys robots.txt, and how to tell a real one from a fake.</p>
+  <ul class="stats">
+    <li><span>29</span>AI training</li>
+    <li><span>26</span>AI search</li>
+    <li><span>26</span>User fetch</li>
+    <li><span>21</span>Other AI</li>
+  </ul>
+</section>
+
+<section id="lookup" class="card">
+  <h2>Look up a User-Agent</h2>
+  <p class="muted">Paste a User-Agent from your logs.</p>
+  <label class="sr" for="ua">User-Agent</label>
+  <textarea id="ua" rows="2" spellcheck="false" placeholder="Mozilla/5.0 AppleWebKit/537.36 (KHTML, like Gecko; compatible; GPTBot/1.2; +https://openai.com/gptbot)"></textarea>
+  <p id="ua-result" class="result" aria-live="polite"></p>
+</section>
+
+<section id="list">
+  <h2>The list</h2>
+  <div class="filters">
+    <label class="sr" for="q">Search bots</label>
+    <input id="q" type="search" placeholder="Search by bot or operator">
+    <div class="chips" role="group" aria-label="Filter by purpose">
+      <button type="button" data-purpose="" aria-pressed="true">All</button>
+      <button type="button" data-purpose="training" aria-pressed="false">AI training</button>
+      <button type="button" data-purpose="search" aria-pressed="false">AI search</button>
+      <button type="button" data-purpose="user" aria-pressed="false">User fetch</button>
+      <button type="button" data-purpose="other" aria-pressed="false">Other AI</button>
+    </div>
+  </div>
+  <div class="table-wrap">
+  <table class="bots">
+    <thead><tr><th scope="col">Bot</th><th scope="col">Operator</th><th scope="col">Purpose</th><th scope="col">Obeys robots.txt</th><th scope="col">Verify by</th></tr></thead>
+    <tbody>
+      <tr data-purpose="training" data-text="ai2bot allen institute for ai"><td><a href="/bots/ai2bot.html">AI2Bot</a></td><td>Allen Institute for AI</td><td><span class="pill training">AI training</span></td><td>–</td><td>–</td></tr>
+      <tr data-purpose="training" data-text="ai2bot-dolma allen institute for ai"><td><a href="/bots/ai2bot-dolma.html">Ai2Bot-Dolma</a></td><td>Allen Institute for AI</td><td><span class="pill training">AI training</span></td><td>–</td><td>–</td></tr>
+      <tr data-purpose="search" data-text="amazon-kendra amazon"><td><a href="/bots/amazon-kendra.html">amazon-kendra</a></td><td>Amazon</td><td><span class="pill search">AI search</span></td><td>Yes</td><td>–</td></tr>
+      <tr data-purpose="search" data-text="amazon-qbusiness amazon"><td><a href="/bots/amazon-qbusiness.html">amazon-QBusiness</a></td><td>Amazon</td><td><span class="pill search">AI search</span></td><td>Yes</td><td>–</td></tr>
+      <tr data-purpose="training" data-text="amazonbot amazon"><td><a href="/bots/amazonbot.html">Amazonbot</a></td><td>Amazon</td><td><span class="pill training">AI training</span></td><td>Yes</td><td>Reverse DNS</td></tr>
+      <tr data-purpose="search" data-text="amzn-searchbot amazon"><td><a href="/bots/amzn-searchbot.html">Amzn-SearchBot</a></td><td>Amazon</td><td><span class="pill search">AI search</span></td><td>Yes</td><td>–</td></tr>
+      <tr data-purpose="user" data-text="amzn-user amazon"><td><a href="/bots/amzn-user.html">Amzn-User</a></td><td>Amazon</td><td><span class="pill user">User fetch</span></td><td>Partly</td><td>–</td></tr>
+      <tr data-purpose="training" data-text="anthropic-ai anthropic"><td><a href="/bots/anthropic-ai.html">anthropic-ai</a></td><td>Anthropic</td><td><span class="pill training">AI training</span></td><td>–</td><td>–</td></tr>
+      <tr data-purpose="search" data-text="applebot apple"><td><a href="/bots/applebot.html">Applebot</a></td><td>Apple</td><td><span class="pill search">AI search</span></td><td>Yes</td><td>IP ranges</td></tr>
+      <tr data-purpose="training" data-text="applebot-extended apple"><td><a href="/bots/applebot-extended.html">Applebot-Extended</a> <span class="tag">robots.txt only</span></td><td>Apple</td><td><span class="pill training">AI training</span></td><td>Yes</td><td>–</td></tr>
+      <tr data-purpose="search" data-text="atlassian-bot atlassian"><td><a href="/bots/atlassian-bot.html">atlassian-bot</a></td><td>Atlassian</td><td><span class="pill search">AI search</span></td><td>Yes</td><td>–</td></tr>
+      <tr data-purpose="search" data-text="azureai-searchbot microsoft"><td><a href="/bots/azureai-searchbot.html">AzureAI-SearchBot</a></td><td>Microsoft</td><td><span class="pill search">AI search</span></td><td>–</td><td>–</td></tr>
+      <tr data-purpose="other" data-text="bedrockbot amazon"><td><a href="/bots/bedrockbot.html">bedrockbot</a></td><td>Amazon</td><td><span class="pill other">Other AI</span></td><td>Yes</td><td>–</td></tr>
+      <tr data-purpose="search" data-text="bravebot brave"><td><a href="/bots/bravebot.html">Bravebot</a></td><td>Brave</td><td><span class="pill search">AI search</span></td><td>–</td><td>–</td></tr>
+      <tr data-purpose="other" data-text="brightbot bright data"><td><a href="/bots/brightbot.html">Brightbot</a></td><td>Bright Data</td><td><span class="pill other">Other AI</span></td><td>–</td><td>–</td></tr>
+      <tr data-purpose="training" data-text="bytespider bytedance"><td><a href="/bots/bytespider.html">Bytespider</a></td><td>ByteDance</td><td><span class="pill training">AI training</span></td><td>–</td><td>–</td></tr>
+      <tr data-purpose="training" data-text="ccbot common crawl"><td><a href="/bots/ccbot.html">CCBot</a></td><td>Common Crawl</td><td><span class="pill training">AI training</span></td><td>Yes</td><td>IP ranges</td></tr>
+      <tr data-purpose="search" data-text="channel3bot channel3"><td><a href="/bots/channel3bot.html">Channel3Bot</a></td><td>Channel3</td><td><span class="pill search">AI search</span></td><td>Yes</td><td>Reverse DNS</td></tr>
+      <tr data-purpose="user" data-text="chatgpt agent openai"><td><a href="/bots/chatgpt-agent.html">ChatGPT Agent</a></td><td>OpenAI</td><td><span class="pill user">User fetch</span></td><td>–</td><td>–</td></tr>
+      <tr data-purpose="user" data-text="chatgpt-user openai"><td><a href="/bots/chatgpt-user.html">ChatGPT-User</a></td><td>OpenAI</td><td><span class="pill user">User fetch</span></td><td>Partly</td><td>IP ranges</td></tr>
+      <tr data-purpose="user" data-text="claude-agent anthropic"><td><a href="/bots/claude-agent.html">Claude-Agent</a></td><td>Anthropic</td><td><span class="pill user">User fetch</span></td><td>–</td><td>–</td></tr>
+      <tr data-purpose="search" data-text="claude-searchbot anthropic"><td><a href="/bots/claude-searchbot.html">Claude-SearchBot</a></td><td>Anthropic</td><td><span class="pill search">AI search</span></td><td>Yes</td><td>–</td></tr>
+      <tr data-purpose="user" data-text="claude-user anthropic"><td><a href="/bots/claude-user.html">Claude-User</a></td><td>Anthropic</td><td><span class="pill user">User fetch</span></td><td>Yes</td><td>–</td></tr>
+      <tr data-purpose="other" data-text="claude-web anthropic"><td><a href="/bots/claude-web.html">Claude-Web</a></td><td>Anthropic</td><td><span class="pill other">Other AI</span></td><td>–</td><td>–</td></tr>
+      <tr data-purpose="training" data-text="claudebot anthropic"><td><a href="/bots/claudebot.html">ClaudeBot</a></td><td>Anthropic</td><td><span class="pill training">AI training</span></td><td>Yes</td><td>–</td></tr>
+      <tr data-purpose="search" data-text="cloudflare-ai-search cloudflare"><td><a href="/bots/cloudflare-ai-search.html">Cloudflare-AI-Search</a></td><td>Cloudflare</td><td><span class="pill search">AI search</span></td><td>Yes</td><td>–</td></tr>
+      <tr data-purpose="search" data-text="cloudflare-autorag cloudflare"><td><a href="/bots/cloudflare-autorag.html">Cloudflare-AutoRAG</a> <span class="tag">robots.txt only</span></td><td>Cloudflare</td><td><span class="pill search">AI search</span></td><td>Yes</td><td>–</td></tr>
+      <tr data-purpose="other" data-text="cohere-ai cohere"><td><a href="/bots/cohere-ai.html">cohere-ai</a></td><td>Cohere</td><td><span class="pill other">Other AI</span></td><td>–</td><td>–</td></tr>
+      <tr data-purpose="training" data-text="cohere-training-data-crawler cohere"><td><a href="/bots/cohere-training-data-crawler.html">cohere-training-data-crawler</a></td><td>Cohere</td><td><span class="pill training">AI training</span></td><td>–</td><td>–</td></tr>
+      <tr data-purpose="other" data-text="cotoyogi rois (japan)"><td><a href="/bots/cotoyogi.html">Cotoyogi</a></td><td>ROIS (Japan)</td><td><span class="pill other">Other AI</span></td><td>Yes</td><td>–</td></tr>
+      <tr data-purpose="training" data-text="deepseekbot deepseek"><td><a href="/bots/deepseekbot.html">DeepSeekBot</a></td><td>DeepSeek</td><td><span class="pill training">AI training</span></td><td>–</td><td>–</td></tr>
+      <tr data-purpose="other" data-text="diffbot diffbot"><td><a href="/bots/diffbot.html">Diffbot</a></td><td>Diffbot</td><td><span class="pill other">Other AI</span></td><td>Partly</td><td>–</td></tr>
+      <tr data-purpose="user" data-text="diffbot-user diffbot"><td><a href="/bots/diffbot-user.html">Diffbot-User</a></td><td>Diffbot</td><td><span class="pill user">User fetch</span></td><td>–</td><td>–</td></tr>
+      <tr data-purpose="other" data-text="doubaobot bytedance"><td><a href="/bots/doubaobot.html">DoubaoBot</a></td><td>ByteDance</td><td><span class="pill other">Other AI</span></td><td>–</td><td>–</td></tr>
+      <tr data-purpose="search" data-text="duckassistbot duckduckgo"><td><a href="/bots/duckassistbot.html">DuckAssistBot</a></td><td>DuckDuckGo</td><td><span class="pill search">AI search</span></td><td>Yes</td><td>IP ranges</td></tr>
+      <tr data-purpose="user" data-text="elevenlabsbot elevenlabs"><td><a href="/bots/elevenlabsbot.html">ElevenlabsBot</a></td><td>ElevenLabs</td><td><span class="pill user">User fetch</span></td><td>Yes</td><td>–</td></tr>
+      <tr data-purpose="training" data-text="elevenlabscrawler elevenlabs"><td><a href="/bots/elevenlabscrawler.html">ElevenlabsCrawler</a></td><td>ElevenLabs</td><td><span class="pill training">AI training</span></td><td>Yes</td><td>–</td></tr>
+      <tr data-purpose="training" data-text="erniebot baidu"><td><a href="/bots/erniebot.html">ERNIEBot</a></td><td>Baidu</td><td><span class="pill training">AI training</span></td><td>–</td><td>–</td></tr>
+      <tr data-purpose="search" data-text="exasearchbot exa"><td><a href="/bots/exasearchbot.html">ExaSearchBot</a></td><td>Exa</td><td><span class="pill search">AI search</span></td><td>Yes</td><td>–</td></tr>
+      <tr data-purpose="user" data-text="exauser exa"><td><a href="/bots/exauser.html">ExaUser</a></td><td>Exa</td><td><span class="pill user">User fetch</span></td><td>No</td><td>–</td></tr>
+      <tr data-purpose="training" data-text="facebookbot meta"><td><a href="/bots/facebookbot.html">FacebookBot</a></td><td>Meta</td><td><span class="pill training">AI training</span></td><td>–</td><td>–</td></tr>
+      <tr data-purpose="other" data-text="firecrawlagent firecrawl"><td><a href="/bots/firecrawlagent.html">FirecrawlAgent</a></td><td>Firecrawl</td><td><span class="pill other">Other AI</span></td><td>Yes</td><td>–</td></tr>
+      <tr data-purpose="user" data-text="gemini-deep-research google"><td><a href="/bots/gemini-deep-research.html">Gemini-Deep-Research</a></td><td>Google</td><td><span class="pill user">User fetch</span></td><td>–</td><td>–</td></tr>
+      <tr data-purpose="user" data-text="google-agent google"><td><a href="/bots/google-agent.html">Google-Agent</a></td><td>Google</td><td><span class="pill user">User fetch</span></td><td>No</td><td>IP ranges</td></tr>
+      <tr data-purpose="other" data-text="google-cloudvertexbot google"><td><a href="/bots/google-cloudvertexbot.html">Google-CloudVertexBot</a></td><td>Google</td><td><span class="pill other">Other AI</span></td><td>Yes</td><td>IP ranges</td></tr>
+      <tr data-purpose="training" data-text="google-extended google"><td><a href="/bots/google-extended.html">Google-Extended</a> <span class="tag">robots.txt only</span></td><td>Google</td><td><span class="pill training">AI training</span></td><td>Yes</td><td>–</td></tr>
+      <tr data-purpose="user" data-text="google-gemininotebook google"><td><a href="/bots/google-gemininotebook.html">Google-GeminiNotebook</a></td><td>Google</td><td><span class="pill user">User fetch</span></td><td>No</td><td>Reverse DNS</td></tr>
+      <tr data-purpose="user" data-text="google-notebooklm google"><td><a href="/bots/google-notebooklm.html">Google-NotebookLM</a></td><td>Google</td><td><span class="pill user">User fetch</span></td><td>No</td><td>Reverse DNS</td></tr>
+      <tr data-purpose="user" data-text="googleagent-mariner google"><td><a href="/bots/googleagent-mariner.html">GoogleAgent-Mariner</a></td><td>Google</td><td><span class="pill user">User fetch</span></td><td>–</td><td>–</td></tr>
+      <tr data-purpose="other" data-text="googleother google"><td><a href="/bots/googleother.html">GoogleOther</a></td><td>Google</td><td><span class="pill other">Other AI</span></td><td>Yes</td><td>IP ranges</td></tr>
+      <tr data-purpose="other" data-text="googleother-image google"><td><a href="/bots/googleother-image.html">GoogleOther-Image</a></td><td>Google</td><td><span class="pill other">Other AI</span></td><td>Yes</td><td>IP ranges</td></tr>
+      <tr data-purpose="other" data-text="googleother-video google"><td><a href="/bots/googleother-video.html">GoogleOther-Video</a></td><td>Google</td><td><span class="pill other">Other AI</span></td><td>Yes</td><td>IP ranges</td></tr>
+      <tr data-purpose="training" data-text="gptbot openai"><td><a href="/bots/gptbot.html">GPTBot</a></td><td>OpenAI</td><td><span class="pill training">AI training</span></td><td>Yes</td><td>IP ranges</td></tr>
+      <tr data-purpose="other" data-text="grokbot xai"><td><a href="/bots/grokbot.html">GrokBot</a></td><td>xAI</td><td><span class="pill other">Other AI</span></td><td>–</td><td>–</td></tr>
+      <tr data-purpose="user" data-text="haiku-searchbot haiku"><td><a href="/bots/haiku-searchbot.html">Haiku-SearchBot</a></td><td>Haiku</td><td><span class="pill user">User fetch</span></td><td>–</td><td>–</td></tr>
+      <tr data-purpose="training" data-text="hunyuan tencent"><td><a href="/bots/hunyuan.html">Hunyuan</a></td><td>Tencent</td><td><span class="pill training">AI training</span></td><td>–</td><td>–</td></tr>
+      <tr data-purpose="search" data-text="iaskspider iask.ai"><td><a href="/bots/iaskspider.html">iaskspider</a></td><td>iAsk.ai</td><td><span class="pill search">AI search</span></td><td>–</td><td>–</td></tr>
+      <tr data-purpose="other" data-text="icc-crawler nict (japan)"><td><a href="/bots/icc-crawler.html">ICC-Crawler</a></td><td>NICT (Japan)</td><td><span class="pill other">Other AI</span></td><td>Yes</td><td>–</td></tr>
+      <tr data-purpose="other" data-text="imagesiftbot hive"><td><a href="/bots/imagesiftbot.html">ImagesiftBot</a></td><td>Hive</td><td><span class="pill other">Other AI</span></td><td>Yes</td><td>–</td></tr>
+      <tr data-purpose="training" data-text="img2dataset img2dataset"><td><a href="/bots/img2dataset.html">img2dataset</a></td><td>img2dataset</td><td><span class="pill training">AI training</span></td><td>–</td><td>–</td></tr>
+      <tr data-purpose="user" data-text="kagi-fetcher kagi"><td><a href="/bots/kagi-fetcher.html">kagi-fetcher</a></td><td>Kagi</td><td><span class="pill user">User fetch</span></td><td>–</td><td>–</td></tr>
+      <tr data-purpose="training" data-text="kangaroo bot kangaroo llm"><td><a href="/bots/kangaroo-bot.html">Kangaroo Bot</a></td><td>Kangaroo LLM</td><td><span class="pill training">AI training</span></td><td>–</td><td>–</td></tr>
+      <tr data-purpose="search" data-text="kimi-searchbot moonshot ai"><td><a href="/bots/kimi-searchbot.html">Kimi-SearchBot</a></td><td>Moonshot AI</td><td><span class="pill search">AI search</span></td><td>Yes</td><td>IP ranges</td></tr>
+      <tr data-purpose="user" data-text="kimi-user moonshot ai"><td><a href="/bots/kimi-user.html">Kimi-User</a></td><td>Moonshot AI</td><td><span class="pill user">User fetch</span></td><td>Partly</td><td>IP ranges</td></tr>
+      <tr data-purpose="training" data-text="kimibot moonshot ai"><td><a href="/bots/kimibot.html">KimiBot</a></td><td>Moonshot AI</td><td><span class="pill training">AI training</span></td><td>Yes</td><td>IP ranges</td></tr>
+      <tr data-purpose="other" data-text="klaviyoaibot klaviyo"><td><a href="/bots/klaviyoaibot.html">KlaviyoAIBot</a></td><td>Klaviyo</td><td><span class="pill other">Other AI</span></td><td>Yes</td><td>–</td></tr>
+      <tr data-purpose="user" data-text="liner-user liner"><td><a href="/bots/liner-user.html">Liner-User</a></td><td>Liner</td><td><span class="pill user">User fetch</span></td><td>Yes</td><td>–</td></tr>
+      <tr data-purpose="other" data-text="linerbot liner"><td><a href="/bots/linerbot.html">LinerBot</a></td><td>Liner</td><td><span class="pill other">Other AI</span></td><td>–</td><td>–</td></tr>
+      <tr data-purpose="search" data-text="linkupbot linkup"><td><a href="/bots/linkupbot.html">LinkupBot</a></td><td>Linkup</td><td><span class="pill search">AI search</span></td><td>Yes</td><td>–</td></tr>
+      <tr data-purpose="user" data-text="manus-user manus"><td><a href="/bots/manus-user.html">Manus-User</a></td><td>Manus</td><td><span class="pill user">User fetch</span></td><td>–</td><td>–</td></tr>
+      <tr data-purpose="training" data-text="meta-externalagent meta"><td><a href="/bots/meta-externalagent.html">Meta-ExternalAgent</a></td><td>Meta</td><td><span class="pill training">AI training</span></td><td>Yes</td><td>–</td></tr>
+      <tr data-purpose="user" data-text="meta-externalfetcher meta"><td><a href="/bots/meta-externalfetcher.html">Meta-ExternalFetcher</a></td><td>Meta</td><td><span class="pill user">User fetch</span></td><td>Partly</td><td>–</td></tr>
+      <tr data-purpose="search" data-text="meta-webindexer meta"><td><a href="/bots/meta-webindexer.html">Meta-WebIndexer</a></td><td>Meta</td><td><span class="pill search">AI search</span></td><td>Yes</td><td>–</td></tr>
+      <tr data-purpose="search" data-text="mistralai-index mistral"><td><a href="/bots/mistralai-index.html">MistralAI-Index</a></td><td>Mistral</td><td><span class="pill search">AI search</span></td><td>–</td><td>IP ranges</td></tr>
+      <tr data-purpose="training" data-text="mistralai-training mistral"><td><a href="/bots/mistralai-training.html">MistralAI-Training</a></td><td>Mistral</td><td><span class="pill training">AI training</span></td><td>Yes</td><td>–</td></tr>
+      <tr data-purpose="user" data-text="mistralai-user mistral"><td><a href="/bots/mistralai-user.html">MistralAI-User</a></td><td>Mistral</td><td><span class="pill user">User fetch</span></td><td>–</td><td>IP ranges</td></tr>
+      <tr data-purpose="user" data-text="mozilla-tabstack mozilla"><td><a href="/bots/mozilla-tabstack.html">Mozilla-Tabstack</a></td><td>Mozilla</td><td><span class="pill user">User fetch</span></td><td>–</td><td>–</td></tr>
+      <tr data-purpose="user" data-text="novaact amazon"><td><a href="/bots/novaact.html">NovaAct</a></td><td>Amazon</td><td><span class="pill user">User fetch</span></td><td>–</td><td>–</td></tr>
+      <tr data-purpose="other" data-text="oai-adsbot openai"><td><a href="/bots/oai-adsbot.html">OAI-AdsBot</a></td><td>OpenAI</td><td><span class="pill other">Other AI</span></td><td>–</td><td>IP ranges</td></tr>
+      <tr data-purpose="search" data-text="oai-searchbot openai"><td><a href="/bots/oai-searchbot.html">OAI-SearchBot</a></td><td>OpenAI</td><td><span class="pill search">AI search</span></td><td>Yes</td><td>IP ranges</td></tr>
+      <tr data-purpose="other" data-text="omgili webz.io"><td><a href="/bots/omgili.html">omgili</a></td><td>Webz.io</td><td><span class="pill other">Other AI</span></td><td>Yes</td><td>–</td></tr>
+      <tr data-purpose="training" data-text="pangubot huawei"><td><a href="/bots/pangubot.html">PanguBot</a></td><td>Huawei</td><td><span class="pill training">AI training</span></td><td>–</td><td>–</td></tr>
+      <tr data-purpose="user" data-text="perplexity-user perplexity"><td><a href="/bots/perplexity-user.html">Perplexity-User</a></td><td>Perplexity</td><td><span class="pill user">User fetch</span></td><td>No</td><td>IP ranges</td></tr>
+      <tr data-purpose="search" data-text="perplexitybot perplexity"><td><a href="/bots/perplexitybot.html">PerplexityBot</a></td><td>Perplexity</td><td><span class="pill search">AI search</span></td><td>Yes</td><td>IP ranges</td></tr>
+      <tr data-purpose="search" data-text="petalbot huawei"><td><a href="/bots/petalbot.html">PetalBot</a></td><td>Huawei</td><td><span class="pill search">AI search</span></td><td>Yes</td><td>Reverse DNS</td></tr>
+      <tr data-purpose="search" data-text="phindbot phind"><td><a href="/bots/phindbot.html">PhindBot</a></td><td>Phind</td><td><span class="pill search">AI search</span></td><td>–</td><td>–</td></tr>
+      <tr data-purpose="training" data-text="qwenbot alibaba"><td><a href="/bots/qwenbot.html">QwenBot</a></td><td>Alibaba</td><td><span class="pill training">AI training</span></td><td>–</td><td>–</td></tr>
+      <tr data-purpose="training" data-text="reflectionbot reflection ai"><td><a href="/bots/reflectionbot.html">Reflectionbot</a></td><td>Reflection AI</td><td><span class="pill training">AI training</span></td><td>Yes</td><td>IP ranges</td></tr>
+      <tr data-purpose="training" data-text="sbintuitionsbot sb intuitions (softbank)"><td><a href="/bots/sbintuitionsbot.html">SBIntuitionsBot</a></td><td>SB Intuitions (SoftBank)</td><td><span class="pill training">AI training</span></td><td>Yes</td><td>–</td></tr>
+      <tr data-purpose="other" data-text="semrushbot-ocob semrush"><td><a href="/bots/semrushbot-ocob.html">SemrushBot-OCOB</a></td><td>Semrush</td><td><span class="pill other">Other AI</span></td><td>–</td><td>–</td></tr>
+      <tr data-purpose="user" data-text="shap-user parallel web systems"><td><a href="/bots/shap-user.html">Shap-User</a></td><td>Parallel Web Systems</td><td><span class="pill user">User fetch</span></td><td>No</td><td>–</td></tr>
+      <tr data-purpose="search" data-text="shapbot parallel web systems"><td><a href="/bots/shapbot.html">ShapBot</a></td><td>Parallel Web Systems</td><td><span class="pill search">AI search</span></td><td>Yes</td><td>IP ranges</td></tr>
+      <tr data-purpose="search" data-text="tavilybot tavily"><td><a href="/bots/tavilybot.html">TavilyBot</a></td><td>Tavily</td><td><span class="pill search">AI search</span></td><td>–</td><td>–</td></tr>
+      <tr data-purpose="search" data-text="terracotta ceramic ai"><td><a href="/bots/terracotta.html">TerraCotta</a></td><td>Ceramic AI</td><td><span class="pill search">AI search</span></td><td>Yes</td><td>–</td></tr>
+      <tr data-purpose="training" data-text="tiktokspider bytedance"><td><a href="/bots/tiktokspider.html">TikTokSpider</a></td><td>ByteDance</td><td><span class="pill training">AI training</span></td><td>–</td><td>–</td></tr>
+      <tr data-purpose="training" data-text="timpibot timpi"><td><a href="/bots/timpibot.html">Timpibot</a></td><td>Timpi</td><td><span class="pill training">AI training</span></td><td>–</td><td>–</td></tr>
+      <tr data-purpose="user" data-text="tongyibot alibaba"><td><a href="/bots/tongyibot.html">TongyiBot</a></td><td>Alibaba</td><td><span class="pill user">User fetch</span></td><td>–</td><td>–</td></tr>
+      <tr data-purpose="training" data-text="webzio-extended webz.io"><td><a href="/bots/webzio-extended.html">Webzio-Extended</a> <span class="tag">robots.txt only</span></td><td>Webz.io</td><td><span class="pill training">AI training</span></td><td>Yes</td><td>–</td></tr>
+      <tr data-purpose="training" data-text="xai-grok xai"><td><a href="/bots/xai-grok.html">xAI-Grok</a></td><td>xAI</td><td><span class="pill training">AI training</span></td><td>–</td><td>–</td></tr>
+      <tr data-purpose="other" data-text="yandexadditional yandex"><td><a href="/bots/yandexadditional.html">YandexAdditional</a></td><td>Yandex</td><td><span class="pill other">Other AI</span></td><td>Partly</td><td>Reverse DNS</td></tr>
+      <tr data-purpose="user" data-text="yiyanbot baidu"><td><a href="/bots/yiyanbot.html">YiyanBot</a></td><td>Baidu</td><td><span class="pill user">User fetch</span></td><td>–</td><td>–</td></tr>
+      <tr data-purpose="search" data-text="youbot you.com"><td><a href="/bots/youbot.html">YouBot</a></td><td>You.com</td><td><span class="pill search">AI search</span></td><td>Yes</td><td>Reverse DNS</td></tr>
+    </tbody>
+  </table>
+  </div>
+  <p id="empty" class="muted" hidden>No bots match.</p>
+</section>
+
+<section id="robots" class="card">
+  <h2>Build your robots.txt</h2>
+  <p class="muted">Choose what to block. Blocking only AI training keeps you in ChatGPT search, Perplexity and other AI answers that send visitors.</p>
+  <div class="checks">
+    <label><input type="checkbox" value="training" checked> <strong>AI training</strong> <span class="muted">collects pages to train AI models</span></label>
+    <label><input type="checkbox" value="search"> <strong>AI search</strong> <span class="muted">powers an AI search or answer product, which can link back to your site</span></label>
+    <label><input type="checkbox" value="user"> <strong>User fetch</strong> <span class="muted">fetches a page because a person asked an AI assistant or agent to</span></label>
+    <label><input type="checkbox" value="other"> <strong>Other AI</strong> <span class="muted">is used for other AI purposes, or its purpose isn't documented</span></label>
+  </div>
+  <pre><code id="robots-out"></code></pre>
+  <button type="button" id="copy">Copy</button>
+  <p class="muted">robots.txt is a request; well-behaved bots follow it. To enforce it on your server, use the ready-made <a href="https://github.com/known-ai-bots/known-ai-bots/blob/main/nginx-block-ai-bots.conf">nginx</a>, <a href="https://github.com/known-ai-bots/known-ai-bots/blob/main/.htaccess">Apache</a>, <a href="https://github.com/known-ai-bots/known-ai-bots/blob/main/Caddyfile">Caddy</a> or <a href="https://github.com/known-ai-bots/known-ai-bots/blob/main/cloudflare-expression.txt">Cloudflare</a> rules.</p>
+</section>
+
+<section class="card">
+  <h2>Use the data</h2>
+  <pre><code>curl https://known-ai-bots.github.io/bots.json
+npm install known-ai-bots</code></pre>
+  <p class="muted">Free to use under the MIT license. Each bot has a <code>name</code>, <code>operator</code>, <code>purpose</code>, and, where known, <code>docs</code>, <code>respectsRobotsTxt</code>, <code>ipRanges</code> and <code>reverseDns</code>. See the <a href="/schema.json">schema</a>.</p>
+</section>
+
+</main>
+<footer class="foot"><div class="wrap">
+  <p>102 bots · updated 2026-12-02 · <a href="https://github.com/known-ai-bots/known-ai-bots">Open source</a> (MIT) · <a href="/bots.json">bots.json</a> · <a href="https://github.com/known-ai-bots/known-ai-bots/blob/main/CONTRIBUTING.md">Suggest a bot</a></p>
+  <p class="muted">Checked every week against the operators' IP-range files and the community <a href="https://github.com/ai-robots-txt/ai.robots.txt">ai.robots.txt</a> list.</p>
+</div></footer>
+<script type="application/json" id="data">[{"n":"AI2Bot","o":"Allen Institute for AI","p":"training","r":false,"t":[]},{"n":"Ai2Bot-Dolma","o":"Allen Institute for AI","p":"training","r":false,"t":[]},{"n":"amazon-kendra","o":"Amazon","p":"search","r":false,"t":[]},{"n":"amazon-QBusiness","o":"Amazon","p":"search","r":false,"t":[]},{"n":"Amazonbot","o":"Amazon","p":"training","r":false,"t":[]},{"n":"Amzn-SearchBot","o":"Amazon","p":"search","r":false,"t":[]},{"n":"Amzn-User","o":"Amazon","p":"user","r":false,"t":[]},{"n":"anthropic-ai","o":"Anthropic","p":"training","r":false,"t":[]},{"n":"Applebot","o":"Apple","p":"search","r":false,"t":[]},{"n":"Applebot-Extended","o":"Apple","p":"training","r":true,"t":[]},{"n":"atlassian-bot","o":"Atlassian","p":"search","r":false,"t":[]},{"n":"AzureAI-SearchBot","o":"Microsoft","p":"search","r":false,"t":[]},{"n":"bedrockbot","o":"Amazon","p":"other","r":false,"t":[]},{"n":"Bravebot","o":"Brave","p":"search","r":false,"t":[]},{"n":"Brightbot","o":"Bright Data","p":"other","r":false,"t":[]},{"n":"Bytespider","o":"ByteDance","p":"training","r":false,"t":[]},{"n":"CCBot","o":"Common Crawl","p":"training","r":false,"t":[]},{"n":"Channel3Bot","o":"Channel3","p":"search","r":false,"t":[]},{"n":"ChatGPT Agent","o":"OpenAI","p":"user","r":false,"t":[]},{"n":"ChatGPT-User","o":"OpenAI","p":"user","r":false,"t":[]},{"n":"Claude-Agent","o":"Anthropic","p":"user","r":false,"t":[]},{"n":"Claude-SearchBot","o":"Anthropic","p":"search","r":false,"t":[]},{"n":"Claude-User","o":"Anthropic","p":"user","r":false,"t":[]},{"n":"Claude-Web","o":"Anthropic","p":"other","r":false,"t":[]},{"n":"ClaudeBot","o":"Anthropic","p":"training","r":false,"t":[]},{"n":"Cloudflare-AI-Search","o":"Cloudflare","p":"search","r":false,"t":[]},{"n":"Cloudflare-AutoRAG","o":"Cloudflare","p":"search","r":true,"t":[]},{"n":"cohere-ai","o":"Cohere","p":"other","r":false,"t":[]},{"n":"cohere-training-data-crawler","o":"Cohere","p":"training","r":false,"t":[]},{"n":"Cotoyogi","o":"ROIS (Japan)","p":"other","r":false,"t":[]},{"n":"DeepSeekBot","o":"DeepSeek","p":"training","r":false,"t":[]},{"n":"Diffbot","o":"Diffbot","p":"other","r":false,"t":[]},{"n":"Diffbot-User","o":"Diffbot","p":"user","r":false,"t":[]},{"n":"DoubaoBot","o":"ByteDance","p":"other","r":false,"t":[]},{"n":"DuckAssistBot","o":"DuckDuckGo","p":"search","r":false,"t":[]},{"n":"ElevenlabsBot","o":"ElevenLabs","p":"user","r":false,"t":[]},{"n":"ElevenlabsCrawler","o":"ElevenLabs","p":"training","r":false,"t":[]},{"n":"ERNIEBot","o":"Baidu","p":"training","r":false,"t":[]},{"n":"ExaSearchBot","o":"Exa","p":"search","r":false,"t":[]},{"n":"ExaUser","o":"Exa","p":"user","r":false,"t":[]},{"n":"FacebookBot","o":"Meta","p":"training","r":false,"t":[]},{"n":"FirecrawlAgent","o":"Firecrawl","p":"other","r":false,"t":[]},{"n":"Gemini-Deep-Research","o":"Google","p":"user","r":false,"t":[]},{"n":"Google-Agent","o":"Google","p":"user","r":false,"t":[]},{"n":"Google-CloudVertexBot","o":"Google","p":"other","r":false,"t":[]},{"n":"Google-Extended","o":"Google","p":"training","r":true,"t":[]},{"n":"Google-GeminiNotebook","o":"Google","p":"user","r":false,"t":[]},{"n":"Google-NotebookLM","o":"Google","p":"user","r":false,"t":[]},{"n":"GoogleAgent-Mariner","o":"Google","p":"user","r":false,"t":[]},{"n":"GoogleOther","o":"Google","p":"other","r":false,"t":[]},{"n":"GoogleOther-Image","o":"Google","p":"other","r":false,"t":[]},{"n":"GoogleOther-Video","o":"Google","p":"other","r":false,"t":[]},{"n":"GPTBot","o":"OpenAI","p":"training","r":false,"t":[]},{"n":"GrokBot","o":"xAI","p":"other","r":false,"t":[]},{"n":"Haiku-SearchBot","o":"Haiku","p":"user","r":false,"t":[]},{"n":"Hunyuan","o":"Tencent","p":"training","r":false,"t":[]},{"n":"iaskspider","o":"iAsk.ai","p":"search","r":false,"t":[]},{"n":"ICC-Crawler","o":"NICT (Japan)","p":"other","r":false,"t":[]},{"n":"ImagesiftBot","o":"Hive","p":"other","r":false,"t":[]},{"n":"img2dataset","o":"img2dataset","p":"training","r":false,"t":[]},{"n":"kagi-fetcher","o":"Kagi","p":"user","r":false,"t":[]},{"n":"Kangaroo Bot","o":"Kangaroo LLM","p":"training","r":false,"t":[]},{"n":"Kimi-SearchBot","o":"Moonshot AI","p":"search","r":false,"t":[]},{"n":"Kimi-User","o":"Moonshot AI","p":"user","r":false,"t":[]},{"n":"KimiBot","o":"Moonshot AI","p":"training","r":false,"t":[]},{"n":"KlaviyoAIBot","o":"Klaviyo","p":"other","r":false,"t":[]},{"n":"Liner-User","o":"Liner","p":"user","r":false,"t":[]},{"n":"LinerBot","o":"Liner","p":"other","r":false,"t":[]},{"n":"LinkupBot","o":"Linkup","p":"search","r":false,"t":[]},{"n":"Manus-User","o":"Manus","p":"user","r":false,"t":[]},{"n":"Meta-ExternalAgent","o":"Meta","p":"training","r":false,"t":[]},{"n":"Meta-ExternalFetcher","o":"Meta","p":"user","r":false,"t":[]},{"n":"Meta-WebIndexer","o":"Meta","p":"search","r":false,"t":[]},{"n":"MistralAI-Index","o":"Mistral","p":"search","r":false,"t":[]},{"n":"MistralAI-Training","o":"Mistral","p":"training","r":false,"t":[]},{"n":"MistralAI-User","o":"Mistral","p":"user","r":false,"t":[]},{"n":"Mozilla-Tabstack","o":"Mozilla","p":"user","r":false,"t":[]},{"n":"NovaAct","o":"Amazon","p":"user","r":false,"t":[]},{"n":"OAI-AdsBot","o":"OpenAI","p":"other","r":false,"t":[]},{"n":"OAI-SearchBot","o":"OpenAI","p":"search","r":false,"t":[]},{"n":"omgili","o":"Webz.io","p":"other","r":false,"t":["omgilibot"]},{"n":"PanguBot","o":"Huawei","p":"training","r":false,"t":[]},{"n":"Perplexity-User","o":"Perplexity","p":"user","r":false,"t":[]},{"n":"PerplexityBot","o":"Perplexity","p":"search","r":false,"t":[]},{"n":"PetalBot","o":"Huawei","p":"search","r":false,"t":[]},{"n":"PhindBot","o":"Phind","p":"search","r":false,"t":[]},{"n":"QwenBot","o":"Alibaba","p":"training","r":false,"t":[]},{"n":"Reflectionbot","o":"Reflection AI","p":"training","r":false,"t":[]},{"n":"SBIntuitionsBot","o":"SB Intuitions (SoftBank)","p":"training","r":false,"t":[]},{"n":"SemrushBot-OCOB","o":"Semrush","p":"other","r":false,"t":[]},{"n":"Shap-User","o":"Parallel Web Systems","p":"user","r":false,"t":[]},{"n":"ShapBot","o":"Parallel Web Systems","p":"search","r":false,"t":[]},{"n":"TavilyBot","o":"Tavily","p":"search","r":false,"t":[]},{"n":"TerraCotta","o":"Ceramic AI","p":"search","r":false,"t":[]},{"n":"TikTokSpider","o":"ByteDance","p":"training","r":false,"t":[]},{"n":"Timpibot","o":"Timpi","p":"training","r":false,"t":[]},{"n":"TongyiBot","o":"Alibaba","p":"user","r":false,"t":[]},{"n":"Webzio-Extended","o":"Webz.io","p":"training","r":true,"t":[]},{"n":"xAI-Grok","o":"xAI","p":"training","r":false,"t":[]},{"n":"YandexAdditional","o":"Yandex","p":"other","r":false,"t":["yandexadditionalbot"]},{"n":"YiyanBot","o":"Baidu","p":"user","r":false,"t":[]},{"n":"YouBot","o":"You.com","p":"search","r":false,"t":[]}]</script>
+<script src="/app.js" defer></script>
+</body>
+</html>

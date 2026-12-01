@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://known-ai-bots.github.io/sitemap.xml
